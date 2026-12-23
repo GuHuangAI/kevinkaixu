@@ -48,7 +48,7 @@
 <header class="wrap phero">
   <h1>Publications</h1>
   <div class="role">
-    189 papers. See also <a href="http://scholar.google.ca/citations?user=GuVkg-8AAAAJ&amp;hl=en">Google Scholar</a>
+    190 papers. See also <a href="http://scholar.google.ca/citations?user=GuVkg-8AAAAJ&amp;hl=en">Google Scholar</a>
     and <a href="http://www.informatik.uni-trier.de/~ley/pers/hd/x/Xu_0004:Kai">DBLP</a>.
     An asterisk (*) marks the corresponding author.
   </div>
@@ -112,6 +112,17 @@
     <div class="v">SIGGRAPH Asia 2026</div>
     <div class="lk"><a href="https://arxiv.org/abs/2609.18504">Paper</a></div>
     <div class="q">InterMASH introduces a unified geometric representation for human and robotic grasp synthesis, using sphere-fixed anchors and low-degree spherical harmonics to encode hand geometry, object geometry, and contact in a compact token sequence. A conditional Diffusion Transformer then jointly generates hand geometry and contact for physically plausible, cross-embodiment grasping.</div>
+  </div>
+</div>
+
+<div class="pub">
+  <img src="images/pub/qin_ram_neurips26.png" alt="RAM normalizes two point clouds, matches features at two scales, and aligns the scans" loading="lazy">
+  <div>
+    <div class="t">Register Anything Model for Generalizable and Robust Point Cloud Registration</div>
+    <div class="a">Zheng Qin, Junhua Xi, Yan Huang, Jiahong Lai, Anwen Huang, Qiong Li*, Guangda Zhang, <span class="me">Kai Xu*</span></div>
+    <div class="v">NeurIPS 2026</div>
+    <div class="lk"><a href="https://arxiv.org/abs/2610.28821">Paper</a><a href="https://github.com/qinzheng93/RegisterAnything">Code</a></div>
+    <div class="q">Register Anything Model (RAM) aligns point clouds from indoor scenes, outdoor environments, and individual objects with a single model. It adapts the resolution of each scan to preserve local geometry, then matches regions and refines individual point correspondences. Across 12 benchmarks, RAM outperforms models trained separately for each domain.</div>
   </div>
 </div>
 
@@ -206,12 +217,23 @@
 </div>
 
 <div class="pub">
+  <img src="images/thumbs/huang_arxiv24.jpg" alt="Simultaneous Image-to-Zero and Zero-to-Noise: Diffusion Models with Analytical Image Attenuation" loading="lazy">
+  <div>
+    <div class="t">Simultaneous Image-to-Zero and Zero-to-Noise: Diffusion Models with Analytical Image Attenuation</div>
+    <div class="a">Yuhang Huang, Zheng Qin, Xinwang Liu, <span class="me">Kai Xu*</span></div>
+    <div class="v">IEEE Transactions on Image Processing (TIP), 2026</div>
+    <div class="lk"><a href="https://arxiv.org/pdf/2306.13720">Paper</a><a href="https://github.com/GuHuangAI/ADM-Public">Code</a></div>
+    <div class="q">We propose an extremely powerful diffusion model ADM. ADM turns the forward image-to-noise mapping into image-to-zero mapping and zero-to-noise mapping. It achieves high-quality results in several generative tasks with much less diffusion steps, thus greatly improving the generation speed. PLEASE TRY IT!</div>
+  </div>
+</div>
+
+<div class="pub">
   <img src="images/thumbs/wang_arxiv26.jpg" alt="RoboBPP: Benchmarking Robotic Online Bin Packing with Physics-based Simulation" loading="lazy">
   <div>
     <div class="t">RoboBPP: Benchmarking Robotic Online Bin Packing with Physics-based Simulation</div>
-    <div class="a">Zhoufeng Wang, Hang Zhao, Juzhan Xu, Shishun Zhang, Zeyu Xiong, Ruizhen Hu, Chenyang Zhu, Zecui Zeng, <span class="me">Kai Xu*</span></div>
-    <div class="v">Submitted, 2026</div>
-    <div class="lk"><a href="https://www.arxiv.org/pdf/2512.04415">Paper</a><a href="https://robot-bin-packing-benchmark.github.io/">Benchmark and Leaderboard</a></div>
+    <div class="a">Zhoufeng Wang, Hang Zhao, Juzhan Xu, Shishun Zhang, Ruizhen Hu, Chenyang Zhu, Zecui Zeng, Weiyan Zhu, Zeyu Xiong, Haibin Yu, <span class="me">Kai Xu*</span></div>
+    <div class="v">International Journal of Robotics Research (IJRR), 2026</div>
+    <div class="lk"><a href="https://arxiv.org/abs/2512.04415">Paper</a><a href="https://robot-bin-packing-benchmark.github.io/">Benchmark and Leaderboard</a></div>
     <div class="q">The paper introduces RoboBPP, a physics-based benchmarking system for robotic online bin packing that uses realistic simulation, industrial datasets, and extended metrics to evaluate the physical feasibility and safety of packing algorithms. RoboBPP provides a standardized, open-source framework complete with visualization tools and an online leaderboard, establishing a reproducible foundation to advance research in physically feasible robotic packing.</div>
   </div>
 </div>
@@ -299,7 +321,7 @@
   <div>
     <div class="t">Dynamic Gaussian-Based Digital Twin Reconstruction of Articulated Multijoint Objects</div>
     <div class="a">Yulin Chen, Junfu Guo, Yumeng Liu, <span class="me">Kai Xu</span>, Ligang Liu, Ruizhen Hu</div>
-    <div class="v">IEEE Computer Graphics and Applications, 2026</div>
+    <div class="v">IEEE Computer Graphics and Applications 46(6): 27–36 (2026)</div>
     <div class="lk"><a href="https://doi.org/10.1109/MCG.2026.3701284">Paper</a></div>
     <div class="q">The method binds Gaussian primitives to an articulated object's kinematic hierarchy and optimizes the model from observations at multiple viewpoints. The resulting digital twin supports new joint configurations and trajectories while preserving coherent geometry and appearance.</div>
   </div>
@@ -738,17 +760,6 @@
     <div class="v">AAAI 2024</div>
     <div class="lk"><a href="https://arxiv.org/pdf/2401.02032">Paper</a><a href="https://github.com/GuHuangAI/DiffusionEdge">Code</a></div>
     <div class="q">We propose the first diffusion model for the task of general edge detection, which we call DiffusionEdge. To avoid expensive computational resources while retaining the generation performance, we apply our recently proposed diffusion model ADM in the latent space and enable the classic cross-entropy loss which is uncertainty-aware in pixel level to directly optimize the parameters in latent space in a distillation manner. We also adopt a decoupled architecture to speed up the denoising process and propose a corresponding adaptive Fourier filter to adjust the latent features of specific frequencies.</div>
-  </div>
-</div>
-
-<div class="pub">
-  <img src="images/thumbs/huang_arxiv24.jpg" alt="Simultaneous Image-to-Zero and Zero-to-Noise: Diffusion Models with Analytical I" loading="lazy">
-  <div>
-    <div class="t">Simultaneous Image-to-Zero and Zero-to-Noise: Diffusion Models with Analytical Image Attenuation</div>
-    <div class="a">Yuhang Huang, Zheng Qin, Xinwang Liu, <span class="me">Kai Xu*</span></div>
-    <div class="v">arXiv:2306.13720</div>
-    <div class="lk"><a href="https://arxiv.org/pdf/2306.13720">Paper</a><a href="https://github.com/GuHuangAI/DDM-Public">Code</a></div>
-    <div class="q">We propose an extrememly powerful diffusion model ADM. ADM turns the forward image-to-noise mapping into image-to-zero mapping and zero-to-noise mapping. It achieves high-quality results in several generative tasks with much less diffusion steps, thus greatly improving the generation speed. PLEASE TRY IT!</div>
   </div>
 </div>
 
